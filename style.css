@@ -1,0 +1,1054 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#f4f7fc;
+color:#333;
+transition:.4s;
+}
+
+/* DARK MODE */
+
+body.dark{
+background:#121212;
+color:#ffffff;
+}
+
+body.dark .card,
+body.dark .project-card,
+body.dark .skill-box,
+body.dark .cert-card,
+body.dark .contact-card{
+background:#1e1e1e;
+color:white;
+}
+
+#themeToggle{
+position:fixed;
+top:20px;
+right:20px;
+padding:12px 15px;
+border:none;
+border-radius:50%;
+cursor:pointer;
+font-size:18px;
+z-index:9999;
+background:#4361ee;
+color:white;
+}
+
+/* NAVBAR */
+
+.navbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px 40px;
+background:linear-gradient(
+135deg,
+#4361ee,
+#7209b7
+);
+position:sticky;
+top:0;
+z-index:1000;
+}
+
+.logo{
+font-size:24px;
+font-weight:bold;
+color:white;
+}
+
+.nav-links{
+display:flex;
+gap:20px;
+list-style:none;
+}
+
+.nav-links a{
+text-decoration:none;
+color:white;
+font-weight:600;
+transition:.3s;
+}
+
+.nav-links a:hover{
+color:#ffd60a;
+}
+
+/* HERO */
+
+.hero{
+height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:20px;
+
+background:
+linear-gradient(
+135deg,
+#4361ee,
+#4cc9f0
+);
+
+color:white;
+}
+
+.profile-img{
+width:200px;
+height:200px;
+border-radius:50%;
+object-fit:cover;
+border:5px solid white;
+box-shadow:
+0 5px 20px rgba(0,0,0,.3);
+margin-bottom:20px;
+}
+
+.hero h1{
+font-size:55px;
+margin-bottom:10px;
+}
+
+.hero h2{
+font-size:30px;
+margin-bottom:20px;
+color:#ffe66d;
+}
+
+.hero p{
+max-width:700px;
+line-height:1.8;
+margin-bottom:25px;
+}
+
+/* BUTTONS */
+
+.btn{
+display:inline-block;
+padding:12px 25px;
+background:white;
+color:#4361ee;
+text-decoration:none;
+border-radius:30px;
+font-weight:bold;
+margin:5px;
+transition:.3s;
+}
+
+.btn:hover{
+transform:scale(1.05);
+}
+
+.secondary-btn{
+background:#ffd60a;
+color:#333;
+}
+
+/* SOCIAL LINKS */
+
+.social-links{
+margin-top:25px;
+display:flex;
+gap:20px;
+}
+
+.social-links a{
+font-size:30px;
+color:white;
+transition:.3s;
+}
+
+.social-links a:hover{
+transform:translateY(-5px);
+color:#ffd60a;
+}
+
+/* SECTIONS */
+
+.section{
+padding:80px 10%;
+}
+
+.section h2{
+text-align:center;
+font-size:40px;
+margin-bottom:35px;
+color:#4361ee;
+}
+
+/* CARD */
+
+.card{
+background:white;
+padding:30px;
+border-radius:15px;
+box-shadow:
+0 5px 20px rgba(0,0,0,.1);
+line-height:1.8;
+}
+
+/* SKILLS */
+
+.skills-grid{
+display:grid;
+grid-template-columns:
+repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.skill-box{
+background:white;
+padding:20px;
+border-radius:15px;
+box-shadow:
+0 5px 15px rgba(0,0,0,.1);
+}
+
+.skill-box h3{
+margin-bottom:10px;
+}
+
+.progress{
+height:15px;
+background:#ddd;
+border-radius:10px;
+overflow:hidden;
+}
+
+.progress-bar{
+height:100%;
+border-radius:10px;
+}
+
+.python{
+width:90%;
+background:#4caf50;
+}
+
+.ml{
+width:85%;
+background:#2196f3;
+}
+
+.java{
+width:80%;
+background:#ff9800;
+}
+
+.js{
+width:75%;
+background:#f44336;
+}
+
+.htmlcss{
+width:85%;
+background:#9c27b0;
+}
+
+.cv{
+width:80%;
+background:#009688;
+}
+
+.nlp{
+width:75%;
+background:#3f51b5;
+}
+
+.dbms{
+width:80%;
+background:#795548;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+.navbar{
+flex-direction:column;
+gap:15px;
+}
+
+.nav-links{
+flex-direction:column;
+align-items:center;
+}
+
+.hero h1{
+font-size:34px;
+}
+
+.hero h2{
+font-size:22px;
+}
+
+.profile-img{
+width:150px;
+height:150px;
+}
+
+.section{
+padding:60px 5%;
+}
+
+}
+/* =========================
+PROJECT SEARCH
+========================= */
+
+#projectSearch{
+width:100%;
+max-width:600px;
+display:block;
+margin:0 auto;
+padding:15px;
+border:none;
+border-radius:10px;
+box-shadow:0 5px 15px rgba(0,0,0,.1);
+font-size:16px;
+}
+
+/* =========================
+PROJECT FILTERS
+========================= */
+
+.project-filters{
+display:flex;
+justify-content:center;
+gap:15px;
+flex-wrap:wrap;
+}
+
+.project-filters button{
+padding:12px 20px;
+border:none;
+border-radius:8px;
+cursor:pointer;
+background:#4361ee;
+color:white;
+font-weight:bold;
+transition:.3s;
+}
+
+.project-filters button:hover{
+background:#3a0ca3;
+transform:translateY(-3px);
+}
+
+/* =========================
+PROJECTS GRID
+========================= */
+
+.projects-grid{
+display:grid;
+grid-template-columns:
+repeat(auto-fit,minmax(320px,1fr));
+gap:25px;
+}
+
+.project-card{
+background:white;
+border-radius:20px;
+overflow:hidden;
+box-shadow:
+0 5px 20px rgba(0,0,0,.1);
+transition:.4s;
+}
+
+.project-card:hover{
+transform:translateY(-10px);
+box-shadow:
+0 10px 30px rgba(0,0,0,.15);
+}
+
+.project-card img{
+width:100%;
+height:220px;
+object-fit:cover;
+}
+
+.project-card h3{
+padding:15px 15px 5px;
+color:#4361ee;
+}
+
+.project-card p{
+padding:0 15px 15px;
+line-height:1.6;
+}
+
+.project-links{
+padding:0 15px 20px;
+}
+
+.project-links a{
+text-decoration:none;
+background:#4361ee;
+color:white;
+padding:10px 18px;
+border-radius:8px;
+display:inline-block;
+transition:.3s;
+}
+
+.project-links a:hover{
+background:#3a0ca3;
+}
+
+/* =========================
+CAROUSEL
+========================= */
+
+.carousel{
+display:flex;
+align-items:center;
+justify-content:center;
+gap:20px;
+}
+
+.carousel button{
+padding:12px 20px;
+border:none;
+border-radius:8px;
+cursor:pointer;
+background:#4361ee;
+color:white;
+font-size:20px;
+}
+
+#carouselImage{
+width:700px;
+max-width:100%;
+height:400px;
+object-fit:cover;
+border-radius:20px;
+box-shadow:
+0 5px 20px rgba(0,0,0,.15);
+}
+
+/* =========================
+CERTIFICATIONS
+========================= */
+
+.cert-grid{
+display:grid;
+grid-template-columns:
+repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.cert-card{
+background:white;
+padding:25px;
+text-align:center;
+border-radius:20px;
+box-shadow:
+0 5px 15px rgba(0,0,0,.1);
+transition:.3s;
+}
+
+.cert-card:hover{
+transform:translateY(-8px);
+}
+
+.cert-card h3{
+margin-bottom:15px;
+color:#4361ee;
+}
+
+.cert-card a{
+text-decoration:none;
+background:#4361ee;
+color:white;
+padding:10px 18px;
+border-radius:8px;
+display:inline-block;
+}
+
+/* =========================
+GITHUB SECTION
+========================= */
+
+.github-grid{
+display:grid;
+grid-template-columns:
+repeat(auto-fit,minmax(300px,1fr));
+gap:25px;
+}
+
+.repo-card{
+background:white;
+padding:25px;
+border-radius:20px;
+box-shadow:
+0 5px 15px rgba(0,0,0,.1);
+transition:.3s;
+}
+
+.repo-card:hover{
+transform:translateY(-8px);
+}
+
+.repo-card h3{
+color:#4361ee;
+margin-bottom:10px;
+}
+
+.repo-card a{
+text-decoration:none;
+color:#4361ee;
+font-weight:bold;
+}
+
+/* =========================
+ACHIEVEMENTS
+========================= */
+
+.achievement-grid{
+display:grid;
+grid-template-columns:
+repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.achievement-card{
+background:white;
+padding:30px;
+border-radius:20px;
+text-align:center;
+box-shadow:
+0 5px 15px rgba(0,0,0,.1);
+transition:.3s;
+}
+
+.achievement-card:hover{
+transform:translateY(-8px);
+background:#4361ee;
+color:white;
+}
+
+.achievement-card h3{
+margin-bottom:10px;
+}
+
+/* =========================
+DARK MODE SUPPORT
+========================= */
+
+body.dark .project-card,
+body.dark .cert-card,
+body.dark .repo-card,
+body.dark .achievement-card{
+background:#1e1e1e;
+color:white;
+}
+
+body.dark .project-card h3,
+body.dark .cert-card h3,
+body.dark .repo-card h3{
+color:#4cc9f0;
+}
+
+/* =========================
+RESPONSIVE
+========================= */
+
+@media(max-width:768px){
+
+.carousel{
+flex-direction:column;
+}
+
+#carouselImage{
+height:250px;
+}
+
+.project-filters{
+flex-direction:column;
+}
+
+.project-filters button{
+width:100%;
+}
+
+}
+/* =========================
+TODO APP
+========================= */
+
+.todo-container{
+background:white;
+padding:30px;
+border-radius:20px;
+box-shadow:0 5px 20px rgba(0,0,0,.1);
+}
+
+.todo-container input{
+width:70%;
+padding:15px;
+border:1px solid #ccc;
+border-radius:10px;
+font-size:16px;
+}
+
+.todo-container button{
+padding:15px 25px;
+border:none;
+background:#4361ee;
+color:white;
+border-radius:10px;
+cursor:pointer;
+font-weight:bold;
+}
+
+#taskList{
+margin-top:20px;
+list-style:none;
+}
+
+#taskList li{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px;
+margin:10px 0;
+background:#eef2ff;
+border-radius:10px;
+font-weight:600;
+}
+
+/* =========================
+NOTES APP
+========================= */
+
+.notes-container{
+background:white;
+padding:30px;
+border-radius:20px;
+box-shadow:0 5px 20px rgba(0,0,0,.1);
+}
+
+#noteInput{
+width:100%;
+height:150px;
+padding:15px;
+border-radius:10px;
+border:1px solid #ccc;
+resize:none;
+font-size:16px;
+}
+
+.notes-container button{
+margin-top:15px;
+padding:12px 25px;
+background:#4361ee;
+color:white;
+border:none;
+border-radius:10px;
+cursor:pointer;
+}
+
+#savedNotes{
+margin-top:20px;
+}
+
+.note-card{
+background:#eef2ff;
+padding:15px;
+margin:10px 0;
+border-radius:10px;
+}
+
+/* =========================
+WEATHER APP
+========================= */
+
+.weather-container{
+background:white;
+padding:30px;
+border-radius:20px;
+box-shadow:0 5px 20px rgba(0,0,0,.1);
+text-align:center;
+}
+
+.weather-container input{
+width:100%;
+padding:15px;
+border:1px solid #ccc;
+border-radius:10px;
+margin-bottom:15px;
+}
+
+.weather-container button{
+padding:12px 25px;
+background:#4361ee;
+color:white;
+border:none;
+border-radius:10px;
+cursor:pointer;
+}
+
+#weatherResult{
+margin-top:20px;
+font-size:18px;
+line-height:1.8;
+}
+
+/* =========================
+JOKE GENERATOR
+========================= */
+
+.joke-container{
+background:white;
+padding:30px;
+border-radius:20px;
+text-align:center;
+box-shadow:0 5px 20px rgba(0,0,0,.1);
+}
+
+.joke-container button{
+padding:12px 25px;
+border:none;
+background:#4361ee;
+color:white;
+border-radius:10px;
+cursor:pointer;
+font-weight:bold;
+}
+
+#jokeText{
+margin-top:20px;
+font-size:18px;
+line-height:1.8;
+}
+
+/* =========================
+CONTACT GRID
+========================= */
+
+.contact-grid{
+display:grid;
+grid-template-columns:
+repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.contact-card{
+background:white;
+padding:25px;
+text-align:center;
+border-radius:20px;
+box-shadow:0 5px 15px rgba(0,0,0,.1);
+transition:.3s;
+}
+
+.contact-card:hover{
+transform:translateY(-8px);
+}
+
+.contact-card i{
+font-size:40px;
+margin-bottom:15px;
+color:#4361ee;
+}
+
+.contact-card a{
+display:inline-block;
+margin-top:10px;
+text-decoration:none;
+color:white;
+background:#4361ee;
+padding:10px 18px;
+border-radius:8px;
+}
+
+/* =========================
+CONTACT FORM
+========================= */
+
+.contact-form-container{
+background:white;
+padding:30px;
+border-radius:20px;
+box-shadow:0 5px 20px rgba(0,0,0,.1);
+}
+
+#contactForm{
+display:flex;
+flex-direction:column;
+gap:15px;
+}
+
+#contactForm input,
+#contactForm textarea{
+padding:15px;
+border:1px solid #ccc;
+border-radius:10px;
+font-size:16px;
+}
+
+#contactForm textarea{
+height:180px;
+resize:none;
+}
+
+#contactForm button{
+padding:15px;
+border:none;
+background:#4361ee;
+color:white;
+font-weight:bold;
+border-radius:10px;
+cursor:pointer;
+}
+
+#formMessage{
+margin-top:15px;
+font-weight:bold;
+color:#28a745;
+}
+
+/* =========================
+FOOTER
+========================= */
+
+footer{
+background:#3a0ca3;
+color:white;
+padding:40px 20px;
+text-align:center;
+margin-top:50px;
+}
+
+.footer-content h3{
+font-size:28px;
+margin-bottom:10px;
+}
+
+.footer-content p{
+margin:10px 0;
+line-height:1.8;
+}
+
+.footer-socials{
+margin:20px 0;
+}
+
+.footer-socials a{
+font-size:28px;
+margin:0 10px;
+color:white;
+transition:.3s;
+}
+
+.footer-socials a:hover{
+color:#ffd60a;
+}
+
+/* =========================
+DARK MODE
+========================= */
+
+body.dark .todo-container,
+body.dark .notes-container,
+body.dark .weather-container,
+body.dark .joke-container,
+body.dark .contact-form-container{
+background:#1e1e1e;
+color:white;
+}
+
+body.dark #taskList li,
+body.dark .note-card{
+background:#2c2c2c;
+}
+
+body.dark input,
+body.dark textarea{
+background:#2c2c2c;
+color:white;
+border:1px solid #555;
+}
+
+/* =========================
+RESPONSIVE
+========================= */
+
+@media(max-width:768px){
+
+.todo-container input{
+width:100%;
+margin-bottom:10px;
+}
+
+.todo-container button{
+width:100%;
+}
+
+.contact-grid{
+grid-template-columns:1fr;
+}
+
+.footer-socials a{
+font-size:24px;
+}
+
+}
+/* Loader */
+
+#loader{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:#121212;
+color:white;
+display:flex;
+justify-content:center;
+align-items:center;
+z-index:99999;
+transition:.5s;
+}
+
+/* Scroll Reveal */
+
+.section{
+opacity:1;
+transform:none;
+transition:.8s;
+}
+
+/* Back To Top */
+
+#backToTop{
+position:fixed;
+bottom:20px;
+right:20px;
+padding:12px 16px;
+border:none;
+border-radius:50%;
+background:#4361ee;
+color:white;
+font-size:20px;
+cursor:pointer;
+display:none;
+z-index:999;
+}
+
+/* Visitor Counter */
+
+.visitor-counter{
+position:fixed;
+bottom:20px;
+left:20px;
+background:#4361ee;
+color:white;
+padding:10px 15px;
+border-radius:10px;
+font-size:14px;
+z-index:999;
+}
+/* CONTACT FORM FIX */
+
+.contact-form-container{
+max-width:700px;
+margin:auto;
+background:white;
+padding:30px;
+border-radius:20px;
+box-shadow:0 5px 20px rgba(0,0,0,.1);
+}
+
+#contactForm{
+display:flex !important;
+flex-direction:column !important;
+gap:15px !important;
+width:100%;
+}
+
+#contactForm input,
+#contactForm textarea,
+#contactForm button{
+display:block;
+width:100%;
+}
+
+#contactForm input,
+#contactForm textarea{
+width:100%;
+padding:15px;
+border:1px solid #ccc;
+border-radius:10px;
+font-size:16px;
+outline:none;
+}
+
+#contactForm input:focus,
+#contactForm textarea:focus{
+border-color:#4361ee;
+}
+
+#contactForm textarea{
+height:180px;
+resize:none;
+}
+
+#contactForm button{
+background:#4361ee;
+color:white;
+border:none;
+padding:15px;
+border-radius:10px;
+font-size:16px;
+font-weight:bold;
+cursor:pointer;
+transition:.3s;
+}
+
+#contactForm button:hover{
+background:#3a0ca3;
+transform:translateY(-2px);
+}
+
+body.dark .contact-form-container{
+background:#1e1e1e;
+}
+
+body.dark #contactForm input,
+body.dark #contactForm textarea{
+background:#2c2c2c;
+color:white;
+border:1px solid #555;
+}
+#contactForm{
+display:flex !important;
+flex-direction:column !important;
+}
+
+#contactForm *{
+width:100% !important;
+margin-bottom:15px;
+}
+#contactForm{
+border:5px solid red !important;
+}
+
+#contactForm input,
+#contactForm textarea,
+#contactForm button{
+display:block !important;
+width:100% !important;
+float:none !important;
+clear:both !important;
+}
